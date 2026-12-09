@@ -19,13 +19,11 @@ function FSU_search(type, keywords) {
       case 'DEPT':
          searchURL = 'https://fsu.edu/cgi-bin/search/new/sframes?TYPE=' + type + '&KEYWORDS=' + keywords;
          break;
-	  //case 'GOOGLE':
       default:
          searchURL = 'https://www.fsu.edu/search/results.html?cx=001481282910879549110%3A7l5zcrhp_cg&cof=FORID%3A9&ie=UTF-8&q=' + keywords;
          break;
    }
-   //location.href = searchURL;
-   window.open(searchURL);
+   window.location.href=searchURL;
    return false;
 }
 
