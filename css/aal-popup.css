@@ -22,6 +22,10 @@ div#libchat_8dc4db4d87bea74f03769d6a5b7e86eb img {
   height: 54px !important;
 }
 
+.klaro_toggle_dialog {
+  display: none;
+}
+
 /* Desktop Styles only */
 @media only screen and (min-width: 986px) {
 
@@ -38,4 +42,7 @@ div#libchat_8dc4db4d87bea74f03769d6a5b7e86eb img {
     height: 70px !important;
   }
 
+  .klaro_toggle_dialog {
+    display: block;
+  }
 }
